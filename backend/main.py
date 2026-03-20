@@ -38,7 +38,7 @@ team_db = [
         "role": "Co-Founder",
         "bio": "IIT Kanpur alumnus focused on engineering innovative snake-like robotic manipulators.",
         "imageUrl": "https://image2url.com/r2/default/images/1773835644542-5e8fb2fa-639c-4855-b9e5-45706c2e9de0.png",
-        "linkedIn": "https://www.linkedin.com/in/prateesh-awasthi/"
+        "linkedIn": "https://www.linkedin.com/in/prateesh-awasthi-4a5215109/"
     },
     {
         "id": 3,
@@ -46,7 +46,7 @@ team_db = [
         "role": "Co-Founder & CTO",
         "bio": "IIT Kanpur alumnus driving the technical vision and R&D for flexible robotic arm technology.",
         "imageUrl": "https://image2url.com/r2/default/images/1773835917357-8f4965c0-d927-4401-91ca-ef817ecde10f.png",
-        "linkedIn": "https://www.linkedin.com/in/ayushranjan-armatrix/"
+        "linkedIn": "https://www.linkedin.com/in/ayranjan/"
     }
 ]
 
